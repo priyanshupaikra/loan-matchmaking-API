@@ -1,0 +1,6 @@
+CustomerID,Name,Location,CreditScoreCategory,LoanAmount
+101,Rohan Sharma,Delhi,Good,800000
+102,Priya Singh,Mumbai,Bad,450000
+103,Amit Patel,Bangalore,Good,1200000
+104,Sneha Gupta,Delhi,Ugly,150000
+105,Vikram Kumar,Chennai,Bad,600000

@@ -1,0 +1,17 @@
+CustomerID,Name,Location,CreditScoreCategory,LoanAmount
+100,Anjitesh Shandilya, Delhi,Good,10000
+101,Rohan Sharma,Delhi,Good,800000
+102,Priya Singh,Mumbai,Bad,450000
+103,Amit Patel,Bangalore,Good,1200000
+104,Sneha Gupta,Delhi,Ugly,150000
+105,Vikram Kumar,Chennai,Bad,600000
+106,Anjali Mehta,Mumbai,Good,2000000
+107,Rajesh Verma,Pune,Bad,300000
+108,Kavita Reddy,Hyderabad,Ugly,90000
+109,Suresh Iyer,Bangalore,Good,1500000
+110,Pooja Desai,Delhi,Bad,250000
+111,Deepak Nair,Kolkata,Good,950000
+112,Sunita Joshi,Pune,Ugly,120000
+113,Arjun Khanna,Mumbai,Good,1800000
+114,Meera Krishnan,Chennai,Bad,550000
+115,Harish Rawat,Delhi,Good,500000

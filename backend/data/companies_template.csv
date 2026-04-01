@@ -1,0 +1,9 @@
+CompanyID,CompanyName,AcceptsCreditScore,MaxLoanAmount,InterestRateCategory,LocationServed
+C01,India Shelter Home Loans,Good,10000000,Low,"All"
+C02,QuickFund Capital,"Good,Bad",500000,Normal,"Delhi,Mumbai,Bangalore"
+C03,SecureLend Inc.,Good,2500000,High,"All"
+C04,GrowthPath Loans,Good,10000000,Low,"Mumbai,Bangalore,Chennai,Hyderabad"
+C05,EasyMoney Providers,"Bad,Ugly",200000,High,"Delhi,Pune,Kolkata"
+C06,Bharat Financials,"Good,Bad",7000000,Normal,"All"
+C07,Urban Trust Bank,Good,1500000,Normal,"Delhi,Mumbai,Pune,Chennai"
+C08,Premier Credit,Good,3000000,Low,"All"
